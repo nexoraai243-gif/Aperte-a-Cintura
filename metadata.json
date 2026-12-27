@@ -1,0 +1,6 @@
+{
+  "name": "APERTE A CINTURA",
+  "description": "Pequenos hábitos. Uma cintura mais saudável. Uma nova versão de si. Plataforma de bem-estar de 20 dias com alimentação angolana, treinos em casa e acompanhamento sustentável.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
